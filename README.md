@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Xisheng Zhang 👋
 
-<!--
-**zxisheng97-glitch/zxisheng97-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent builder interested in quantitative trading, AI agents, and practical tools for everyday life. I design products and workflows, and build them with AI coding assistants.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **A-share quantitative trading systems** — multi-factor stock selection and swing-trading strategies, with strict rules against look-ahead bias and overfitting. Backtested over long horizons and run in paper trading on cloud servers.
+- **Star English** — a review-and-reinforcement English learning app for primary-school students: listening picture-book stories, vocabulary drills, and grammar practice. Deployed on my own server with neural text-to-speech.
+- **Multi-agent AI workflow** — a three-agent system (commander / worker / reviewer) connected to WeChat, handling research, operations, and daily automation.
+- **Small-business data tools** — purchase-price ledgers and price-change alerts for a food business, turning paper receipts into structured, comparable data.
+
+## Interests
+
+Quantitative finance · AI agents · robotics & semiconductors · gold & macro · food and daily life
